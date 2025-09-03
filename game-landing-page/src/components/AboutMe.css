@@ -1,0 +1,97 @@
+ .about-me-section {
+     padding: 4rem 2rem;
+     text-align: center;
+     max-width: 800px;
+     margin: 0 auto;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+
+.about-me-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+ .profile-pic {
+     width: 150px;
+     height: 150px;
+     border-radius: 50%;
+     margin-bottom: 1.6rem;
+     border: 3px solid #00aaff;
+     overflow: hidden;
+     position: relative;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+
+ .profile-pic img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+    transform: scale(1.5) translateY(10px);
+     display: block;
+}
+@media (max-width: 600px) {
+    .about-me-section {
+        padding: 2rem 0.5rem;
+        max-width: 100%;
+    }
+    .profile-pic {
+        width: 100px;
+        height: 100px;
+    }
+        .profile-pic img {
+            transform: scale(1.5) translateY(0px);
+    }
+}
+}
+
+.short-intro {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.long-intro {
+    text-align: left;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+}
+
+.long-intro h4 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: #00aaff;
+}
+
+.long-intro ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 1rem;
+}
+
+.long-intro li {
+    margin-bottom: 0.5rem;
+}
+
+.read-more-btn {
+    background-color: transparent;
+    color: #00aaff;
+    border: 2px solid #00aaff;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 1rem;
+    border-radius: 5px;
+}
+
+.read-more-btn:hover {
+    background-color: #00aaff;
+    color: #fff;
+}

@@ -1,0 +1,24 @@
+.tech-stack-section {
+    padding: 4rem 2rem;
+    background-color: #1a1a1a;
+    text-align: center;
+}
+
+.tech-stack-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.tech-icons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.tech-icons span {
+    font-size: 1.2rem;
+    background-color: #2a2a2a;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
